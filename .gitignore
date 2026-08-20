@@ -1,0 +1,14 @@
+/_build/
+/deps/
+/doc/
+/cover/
+erl_crash.dump
+*.beam
+/.elixir_ls/
+/test/support/oracle/dump_track
+/priv/plts/
+
+# Project documents live in a separate repository (docs/.git)
+/docs/
+/.claude/
+/.local/
